@@ -72,6 +72,12 @@
       "name": "数车预习作业",
       "count": 11,
       "questionsPath": "banks/cnc-lathe-preview/questions.json"
+    },
+    {
+      "id": "wedm-preview",
+      "name": "WEDM（预习作业）",
+      "count": 10,
+      "questionsPath": "banks/wedm-preview/questions.json"
     }
   ]
 }
