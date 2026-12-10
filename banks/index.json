@@ -78,6 +78,12 @@
       "name": "WEDM（预习作业）",
       "count": 10,
       "questionsPath": "banks/wedm-preview/questions.json"
+    },
+    {
+      "id": "cad-cam-preview",
+      "name": "CAD/CAM（预习作业）",
+      "count": 10,
+      "questionsPath": "banks/cad-cam-preview/questions.json"
     }
   ]
 }
