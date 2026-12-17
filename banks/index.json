@@ -84,6 +84,12 @@
       "name": "CAD/CAM（预习作业）",
       "count": 10,
       "questionsPath": "banks/cad-cam-preview/questions.json"
+    },
+    {
+      "id": "digital-twin-preview",
+      "name": "工程场景数字化 DT（预习作业）",
+      "count": 10,
+      "questionsPath": "banks/digital-twin-preview/questions.json"
     }
   ]
 }
